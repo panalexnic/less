@@ -1,0 +1,40 @@
+{
+    "users":[
+        {
+            "name": "Alex",
+            "type": "Admin",
+            "age": "32",
+            "social":{
+                "vkontakte": "https://vk.vom/id=121523421",
+                "facebook": "https://facebook.com/id=362234652"
+            }
+        },
+                {
+            "name": "Bob",
+            "type": "Rgular",
+            "age": "12",
+            "social":{
+                "vkontakte": "https://vk.vom/id=23464565",
+                "facebook": "https://facebook.com/id=632462134"
+            }
+        },
+                {
+            "name": "Alice",
+            "type": "Regular",
+            "age": "19",
+            "social":{
+                "vkontakte": "https://vk.vom/id=94385794",
+                "facebook": "https://facebook.com/id=87412389"
+            }
+        },
+                {
+            "name": "George",
+            "type": "Regular",
+            "age": "25",
+            "social":{
+                "vkontakte": "https://vk.vom/id=43214990",
+                "facebook": "https://facebook.com/id=5420844"
+            }
+        }
+    ]
+}
